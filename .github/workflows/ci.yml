@@ -17,12 +17,6 @@ name: CI
 #   - Production HTTP inference service
 
 on:
-  push:
-    branches:
-      - main
-      - "feature/*"
-      - "qjl-beta-repair*"
-  pull_request:
   workflow_dispatch:
 
 jobs:
